@@ -3,4 +3,4 @@ This repository contains our study on analyzing biases in FAERS following the Me
 
 The preprint paper "Bias and Fairness Analysis of FAERS Conforming to Mehrabi et al. Framework: Evidence from Notable Pharmacovigilance Case Studies" is available on arXiv: https://arxiv.org/abs/2612.28322
 
-A one-page abstract was presented at the IEEE-EMBS International Conference on Biomedical and Health Informatics (BHI’26). 
+A one-page abstract, "Bias and Fairness Analysis of FAERS: Evidence from Notable Pharmacovigilance Case Studies," was presented at the IEEE-EMBS International Conference on Biomedical and Health Informatics (BHI’26). 
