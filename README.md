@@ -1,2 +1,6 @@
 # Bias_Fairness_FAERS_Notable_Cases
-This repository contains the study in analyzing biases of FAERS following the Mehrabi bias framework (ACM Comput. Sury. 2021)
+This repository contains our study on analyzing biases in FAERS following the Mehrabi bias framework (ACM Comput. Sury. 2021).
+
+The preprint paper "Bias and Fairness Analysis of FAERS Conforming to Mehrabi et al. Framework: Evidence from Notable Pharmacovigilance Case Studies" is available on arXiv: https://arxiv.org/abs/2612.28322
+
+A one-page abstract was presented at the IEEE-EMBS International Conference on Biomedical and Health Informatics (BHI’26). 
